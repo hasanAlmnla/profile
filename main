@@ -6,5 +6,7 @@ public class hasan
     public static void main(String[] args) {
         System.out.println("Hello, World!");
         System.out.println("Sum of a and b is: " + c);
+        a=a+1;
+                System.out.println(a);
     }
 }
